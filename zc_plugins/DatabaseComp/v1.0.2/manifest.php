@@ -1,17 +1,12 @@
 <?php
 
-$plugin_folder = basename(dirname(__DIR__));
-$version_folder = basename(__DIR__);
-
-$plugin_readme = (defined('DIR_WS_CATALOG') ? DIR_WS_CATALOG : '/') . 'zc_plugins/' . $plugin_folder . '/' . $version_folder . '/readme.html';
 $plugin_github = 'https://github.com/piloujp/Database-Structure-Compare-Tool';
 $plugin_forum = 'https://www.zen-cart.com/threads/207405';
 
-$button_readme = '<a class="btn btn-primary btn-sm" href="' . $plugin_readme . '" target="_blank"><i class="fa fa-book"></i> Readme</a>';
-$button_github = '<a class="btn btn-info btn-sm" href="' . $plugin_github . '" target="_blank"><i class="fa-solid fa-code-branch"></i> GitHub</a>';
+$button_github = '<a class="btn btn-info btn-sm" href="' . $plugin_github . '" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-code-branch"></i> GitHub</a>';
 $button_forum  = '<a class="btn btn-success btn-sm" href="' . $plugin_forum . '" target="_blank"><i class="fa fa-comments"></i> Forum</a>';
 
-$buttons = '<div class="buttons my-2">' . $button_readme . ' ' . $button_github . ' ' . $button_forum . '</div>';
+$buttons = '<div class="buttons my-2">' . $button_github . ' ' . $button_forum . '</div>';
 
 return [
     'pluginVersion' => 'v1.0.2',
